@@ -1,3 +1,7 @@
 node_modules
 .next/
 .env
+# Golder Dev OS: machine-local dev-server config + scratch space
+.devserver
+temp/
+.claude/launch.json
